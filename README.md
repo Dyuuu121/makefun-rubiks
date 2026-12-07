@@ -1,8 +1,8 @@
 # Shorter Two-Phase — Rubik's Cube Solver
 
 [![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Dyuuu121/REPO-NAME/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Dyuuu121/REPO-NAME/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Dyuuu121/makefun-rubiks/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Dyuuu121/makefun-rubiks/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
 
 > Badge note: replace `REPO-NAME` in the rank/reward badge URLs with the real GitHub repository name before submitting; the first badge and bounty link are already live.
 
